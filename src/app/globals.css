@@ -1,0 +1,65 @@
+/* src/app/globals.css */
+
+@import "tailwindcss";
+
+:root {
+  --primary: #036799;
+  --secondary: #d19223;
+  --success: #dc3545;
+  --black: #000000;
+  --white: #ffffff;
+  --dark_gray: #737373;
+  --gray_200: #e5e5e5;
+  --background: var(--white);
+  --foreground: var(--black);
+}
+
+@theme {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-success: var(--success);
+  --color-black: var(--black);
+  --color-white: var(--white);
+  --color-dark_gray: var(--dark_gray);
+  --color-gray_200: var(--gray_200);
+  --font-poppins: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.primary_btn {
+  @apply inline-block cursor-pointer rounded-lg border border-transparent bg-blue-500 px-4 py-1.5 text-sm text-white transition-colors duration-300 ease-linear hover:border-blue-500 hover:bg-white hover:text-blue-500 2xl:px-6 2xl:py-2 2xl:text-base;
+}
+.secondary_btn {
+  @apply inline-block cursor-pointer rounded-lg border border-transparent bg-green-500 px-4 py-1.5 text-sm text-white transition-colors duration-300 ease-linear hover:border-green-500 hover:bg-white hover:text-green-500 2xl:px-6 2xl:py-2 2xl:text-base;
+}
+
+.textarea_field {
+  @apply w-full;
+}
+
+.input_field {
+  @apply focus:border-primary w-full rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-800 outline-none transition focus:ring-1 focus:ring-orange-100;
+}
+
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+  cursor: pointer;
+}
