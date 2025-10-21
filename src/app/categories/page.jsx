@@ -1,5 +1,7 @@
 export default function CategoriesPage() {
   return (
-    <div className="flex justify-center items-center">Categories Page</div>
+    <div className="rounded-lg shadow-sm bg-white flex justify-center items-center h-full">
+      Categories
+    </div>
   );
 }

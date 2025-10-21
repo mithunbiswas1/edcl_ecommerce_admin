@@ -1,3 +1,7 @@
-export default function DashBoardPage() {
-  return <div className="flex justify-center items-center">DashBoard Page</div>;
+export default function AllOrdersPage() {
+  return (
+    <div className="rounded-lg shadow-sm bg-white flex justify-center items-center h-full">
+      Dashboard
+    </div>
+  );
 }

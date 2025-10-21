@@ -1,5 +1,7 @@
 export default function SubCategoriesPage() {
   return (
-    <div className="flex justify-center items-center">Sub Categories Page</div>
+    <div className="rounded-lg shadow-sm bg-white flex justify-center items-center h-full">
+      Sub Categories
+    </div>
   );
 }

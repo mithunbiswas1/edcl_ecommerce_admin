@@ -1,6 +1,6 @@
 import "@/app/globals.css";
+import MainLayout from "@/components/layout/MainLayout";
 
-import { LanguageProvider } from "@/contexts/LanguageContext";
 import { Hanken_Grotesk } from "next/font/google";
 
 const hankenGrotesk = Hanken_Grotesk({
@@ -21,7 +21,7 @@ export default function RootLayout({ children }) {
         cz-shortcut-listen="true"
         className={`antialiased ${hankenGrotesk.className}`}
       >
-        <LanguageProvider>{children}</LanguageProvider>
+        <MainLayout>{children}</MainLayout>
       </body>
     </html>
   );

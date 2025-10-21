@@ -1,12 +1,9 @@
-"use client";
-
-import MainLayout from "@/components/layout/MainLayout";
-import AllOrder from "./_components/AllOrder";
+import OrdersSummary from "./_components/OrdersSummary";
 
 export default function AllOrdersPage() {
   return (
-    <MainLayout>
-      <AllOrder />
-    </MainLayout>
+    <>
+      <OrdersSummary />
+    </>
   );
 }

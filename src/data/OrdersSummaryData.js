@@ -1,0 +1,42 @@
+export const OrdersSummaryData = [
+  {
+    id: 1,
+    title: "Total Orders",
+    value: 120,
+    subtitle: "Total Orders",
+    change: "+12.8%",
+    icon: "/svg_icon/gallery.svg",
+  },
+  {
+    id: 2,
+    title: "Pending Orders",
+    value: 71,
+    subtitle: "Pending Orders",
+    change: "+12.8%",
+    icon: "/svg_icon/2user.svg",
+  },
+  {
+    id: 3,
+    title: "Processing Orders",
+    value: 10,
+    subtitle: "Processing Orders",
+    change: "+3.4%",
+    icon: "/svg_icon/add.svg",
+  },
+  {
+    id: 4,
+    title: "Delivered Orders",
+    value: 12,
+    subtitle: "Pending",
+    change: "+12.8%",
+    icon: "/svg_icon/clock.svg",
+  },
+  {
+    id: 5,
+    title: "Cancelled Orders",
+    value: 30,
+    subtitle: "Cancelled Orders",
+    change: "+3.4%",
+    icon: "/svg_icon/add.svg",
+  },
+];
